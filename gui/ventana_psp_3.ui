@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QDialog" name="Form">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>460</width><height>380</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PSP 3 — Búsqueda Inversa de x</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QDialog, QWidget { background-color: #F7F5F2; }
+QLabel {
+    color: #7A7268; font-family: "Segoe UI";
+    font-size: 12px; font-weight: 600; background: transparent;
+}
+QLabel#labelHeader { color: #2E2820; font-size: 18px; font-weight: 700; }
+QLabel#labelSub    { color: #B0A89E; font-size: 11px; font-weight: 400; }
+QLineEdit {
+    background-color: #FFFFFF; border: 1px solid #E0D8CE;
+    border-radius: 6px; padding: 8px 14px;
+    color: #2E2820; font-family: "Segoe UI"; font-size: 13px;
+}
+QLineEdit:focus { border: 1px solid #C09870; }
+QPushButton {
+    background-color: #2E2820; color: #F7F5F2;
+    border: none; border-radius: 6px; padding: 9px 18px;
+    font-family: "Segoe UI"; font-size: 12px; font-weight: 600;
+}
+QPushButton:hover   { background-color: #4A3F35; }
+QPushButton:pressed { background-color: #1E1810; }
+QPushButton#btnSalir {
+    background-color: transparent; color: #B0A89E;
+    border: 1px solid #E0D8CE;
+}
+QPushButton#btnSalir:hover { background-color: #F0EBE3; color: #7A7268; }
+QPushButton#btnCaso1, QPushButton#btnCaso2, QPushButton#btnCaso3 {
+    background-color: #F7F5F2; color: #A89880;
+    border: 1px solid #E0D8CE; font-size: 11px; padding: 7px 10px;
+}
+QPushButton#btnCaso1:hover, QPushButton#btnCaso2:hover, QPushButton#btnCaso3:hover {
+    background-color: #F0EBE3; color: #5C5248; border-color: #C8B89A;
+}
+QLabel#labelXResultado {
+    background-color: #FFFFFF; border: 1px solid #DDD0C0;
+    border-radius: 6px; color: #7A5C38;
+    font-family: "Segoe UI"; font-size: 18px; font-weight: 700;
+    padding: 10px 20px; min-width: 140px;
+}
+   </string>
+  </property>
+
+  <layout class="QVBoxLayout" name="vRoot">
+   <property name="spacing"><number>0</number></property>
+   <property name="leftMargin"><number>0</number></property><property name="topMargin"><number>0</number></property>
+   <property name="rightMargin"><number>0</number></property><property name="bottomMargin"><number>0</number></property>
+
+   <!-- HEADER -->
+   <item>
+    <widget class="QWidget" name="wHeader">
+     <property name="maximumHeight"><number>72</number></property>
+     <property name="styleSheet">
+      <string notr="true">QWidget#wHeader { background-color:#FFFFFF; border-bottom:1px solid #EDE7DE; }</string>
+     </property>
+     <layout class="QHBoxLayout" name="hHeader">
+      <property name="leftMargin"><number>28</number></property><property name="topMargin"><number>0</number></property>
+      <property name="rightMargin"><number>28</number></property><property name="bottomMargin"><number>0</number></property>
+      <item>
+       <layout class="QVBoxLayout" name="vHT">
+        <property name="spacing"><number>2</number></property>
+        <item><widget class="QLabel" name="labelHeader">
+         <property name="text"><string>Búsqueda Inversa de x</string></property>
+        </widget></item>
+        <item><widget class="QLabel" name="labelSub">
+         <property name="text"><string>PSP 3  ·  Encuentra x tal que  ∫₀ˣ f(t, dof) dt = p</string></property>
+        </widget></item>
+       </layout>
+      </item>
+      <item><spacer><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+      <item><widget class="QLabel" name="labelBadge">
+       <property name="text"><string>PSP 3</string></property>
+       <property name="styleSheet">
+        <string notr="true">color:#C09870; font-family:"Segoe UI"; font-size:10px; font-weight:700; letter-spacing:2px; background:transparent;</string>
+       </property>
+      </widget></item>
+     </layout>
+    </widget>
+   </item>
+
+   <!-- BODY -->
+   <item>
+    <layout class="QVBoxLayout" name="vBody">
+     <property name="spacing"><number>14</number></property>
+     <property name="leftMargin"><number>36</number></property><property name="topMargin"><number>28</number></property>
+     <property name="rightMargin"><number>36</number></property><property name="bottomMargin"><number>0</number></property>
+
+     <item><widget class="QLabel" name="labelParamTitle">
+      <property name="text"><string>PARÁMETROS</string></property>
+      <property name="styleSheet">
+       <string notr="true">color:#C5BDB3; font-family:"Segoe UI"; font-size:9px; font-weight:700; letter-spacing:2px; background:transparent;</string>
+      </property>
+     </widget></item>
+
+     <!-- p -->
+     <item><layout class="QHBoxLayout" name="hP">
+      <property name="spacing"><number>14</number></property>
+      <item><widget class="QLabel" name="labelP">
+       <property name="text"><string>Probabilidad (p)</string></property>
+       <property name="minimumWidth"><number>180</number></property>
+      </widget></item>
+      <item><widget class="QLineEdit" name="editP">
+       <property name="placeholderText"><string>Ej: 0.45</string></property>
+      </widget></item>
+     </layout></item>
+
+     <!-- dof -->
+     <item><layout class="QHBoxLayout" name="hDof">
+      <property name="spacing"><number>14</number></property>
+      <item><widget class="QLabel" name="labelDof">
+       <property name="text"><string>Grados de libertad (dof)</string></property>
+       <property name="minimumWidth"><number>180</number></property>
+      </widget></item>
+      <item><widget class="QLineEdit" name="editDof">
+       <property name="placeholderText"><string>Ej: 15</string></property>
+      </widget></item>
+     </layout></item>
+
+     <item><widget class="QPushButton" name="btnCalcular">
+      <property name="text"><string>Buscar valor de x</string></property>
+      <property name="minimumHeight"><number>40</number></property>
+     </widget></item>
+
+     <item><widget class="QFrame" name="div1">
+      <property name="frameShape"><enum>QFrame::HLine</enum></property>
+      <property name="styleSheet"><string notr="true">background:#EDE7DE; max-height:1px; border:none;</string></property>
+     </widget></item>
+
+     <!-- resultado x -->
+     <item><widget class="QLabel" name="labelResultTitle">
+      <property name="text"><string>RESULTADO</string></property>
+      <property name="styleSheet">
+       <string notr="true">color:#C5BDB3; font-family:"Segoe UI"; font-size:9px; font-weight:700; letter-spacing:2px; background:transparent;</string>
+      </property>
+     </widget></item>
+
+     <item><layout class="QHBoxLayout" name="hResult">
+      <item><widget class="QLabel" name="labelXLabel">
+       <property name="text"><string>Valor de x encontrado</string></property>
+      </widget></item>
+      <item><spacer><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+      <item><widget class="QLabel" name="labelXResultado">
+       <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+       <property name="text"><string>—</string></property>
+       <property name="alignment"><set>Qt::AlignCenter</set></property>
+      </widget></item>
+     </layout></item>
+
+     <item><widget class="QFrame" name="div2">
+      <property name="frameShape"><enum>QFrame::HLine</enum></property>
+      <property name="styleSheet"><string notr="true">background:#EDE7DE; max-height:1px; border:none;</string></property>
+     </widget></item>
+
+     <!-- casos (3 del PDF) -->
+     <item><widget class="QLabel" name="labelCasosTit">
+      <property name="text"><string>CASOS DE PRUEBA  (Tabla 1 — PSP 3)</string></property>
+      <property name="styleSheet">
+       <string notr="true">color:#C5BDB3; font-family:"Segoe UI"; font-size:9px; font-weight:700; letter-spacing:2px; background:transparent;</string>
+      </property>
+     </widget></item>
+
+     <item><layout class="QHBoxLayout" name="hCasos">
+      <property name="spacing"><number>8</number></property>
+      <item><widget class="QPushButton" name="btnCaso1">
+       <property name="text"><string>p=0.20 dof=6</string></property>
+      </widget></item>
+      <item><widget class="QPushButton" name="btnCaso2">
+       <property name="text"><string>p=0.45 dof=15</string></property>
+      </widget></item>
+      <item><widget class="QPushButton" name="btnCaso3">
+       <property name="text"><string>p=0.495 dof=4</string></property>
+      </widget></item>
+     </layout></item>
+
+     <item><spacer><property name="orientation"><enum>Qt::Vertical</enum></property></spacer></item>
+
+    </layout>
+   </item>
+
+   <!-- FOOTER -->
+   <item>
+    <widget class="QWidget" name="wFooter">
+     <property name="maximumHeight"><number>58</number></property>
+     <property name="styleSheet">
+      <string notr="true">QWidget#wFooter { background-color:#FFFFFF; border-top:1px solid #EDE7DE; }</string>
+     </property>
+     <layout class="QHBoxLayout" name="hFooter">
+      <property name="leftMargin"><number>28</number></property><property name="topMargin"><number>0</number></property>
+      <property name="rightMargin"><number>28</number></property><property name="bottomMargin"><number>0</number></property>
+      <item><spacer><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+      <item><widget class="QPushButton" name="btnSalir">
+       <property name="text"><string>Cerrar</string></property>
+       <property name="minimumWidth"><number>100</number></property>
+      </widget></item>
+     </layout>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

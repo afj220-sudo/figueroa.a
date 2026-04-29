@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>menuPrincipal</class>
+ <widget class="QMainWindow" name="menuPrincipal">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1004</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Proyecto Final — Alejandra Figueroa Juarez</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QMainWindow, QWidget { background-color: #F7F5F2; }
+QMenuBar {
+    background-color: #FFFFFF; color: #5C5248;
+    font-family: &quot;Segoe UI&quot;; font-size: 12px; font-weight: 600;
+    border-bottom: 1px solid #E8E2DA; padding: 3px 0px;
+}
+QMenuBar::item { background: transparent; padding: 6px 16px; border-radius: 4px; }
+QMenuBar::item:selected { background-color: #F0EBE3; color: #7C6F5E; }
+QMenu {
+    background-color: #FFFFFF; color: #5C5248;
+    border: 1px solid #E0D8CE; border-radius: 8px; padding: 6px;
+    font-family: &quot;Segoe UI&quot;; font-size: 12px;
+}
+QMenu::item { padding: 8px 22px; border-radius: 4px; }
+QMenu::item:selected { background-color: #F0EBE3; color: #7C6F5E; }
+QMenu::separator { height: 1px; background: #EDE7DE; margin: 4px 10px; }
+QStatusBar { background-color: #FFFFFF; color: #C5BDB3; font-size: 10px; border-top: 1px solid #EDE7DE; }
+   </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="vRoot">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <layout class="QVBoxLayout" name="vHero">
+      <property name="spacing">
+       <number>8</number>
+      </property>
+      <property name="leftMargin">
+       <number>64</number>
+      </property>
+      <property name="topMargin">
+       <number>52</number>
+      </property>
+      <property name="rightMargin">
+       <number>64</number>
+      </property>
+      <property name="bottomMargin">
+       <number>44</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="labelChip">
+        <property name="styleSheet">
+         <string notr="true">color:#A89880; font-family:&quot;Segoe UI&quot;; font-size:10px; font-weight:700; letter-spacing:3px; background:transparent;</string>
+        </property>
+        <property name="text">
+         <string>PROYECTO FINAL  ·  MÉTODOS NUMÉRICOS</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelTitulo">
+        <property name="styleSheet">
+         <string notr="true">color:#2E2820; font-family:&quot;Segoe UI&quot;; font-size:28px; font-weight:700; letter-spacing:-0.5px; background:transparent;</string>
+        </property>
+        <property name="text">
+         <string>Alejandra Figueroa Juarez | Luis Santiago Muñoz Rocha</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="hCards">
+      <property name="spacing">
+       <number>14</number>
+      </property>
+      <property name="leftMargin">
+       <number>64</number>
+      </property>
+      <property name="topMargin">
+       <number>36</number>
+      </property>
+      <property name="rightMargin">
+       <number>64</number>
+      </property>
+      <property name="bottomMargin">
+       <number>0</number>
+      </property>
+      <item>
+       <layout class="QVBoxLayout" name="vC1">
+        <property name="spacing">
+         <number>5</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="c1tag">
+          <property name="styleSheet">
+           <string notr="true">color:#A89880; font-family:&quot;Segoe UI&quot;; font-size:9px; font-weight:700; letter-spacing:2.5px; background:transparent;</string>
+          </property>
+          <property name="text">
+           <string>PSP 1</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelPSP1">
+          <property name="styleSheet">
+           <string notr="true">color:#2E2820; font-family:&quot;Segoe UI&quot;; font-size:14px; font-weight:600; background:transparent;</string>
+          </property>
+          <property name="text">
+           <string>Regresión Lineal Simple</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="vC2">
+        <property name="spacing">
+         <number>5</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="c2tag">
+          <property name="styleSheet">
+           <string notr="true">color:#7A9E8A; font-family:&quot;Segoe UI&quot;; font-size:9px; font-weight:700; letter-spacing:2.5px; background:transparent;</string>
+          </property>
+          <property name="text">
+           <string>PSP 2</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelPSP2">
+          <property name="styleSheet">
+           <string notr="true">color:#2E2820; font-family:&quot;Segoe UI&quot;; font-size:14px; font-weight:600; background:transparent;</string>
+          </property>
+          <property name="text">
+           <string>Integración de Simpson</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="vC3">
+        <property name="spacing">
+         <number>5</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="c3tag">
+          <property name="styleSheet">
+           <string notr="true">color:#C09870; font-family:&quot;Segoe UI&quot;; font-size:9px; font-weight:700; letter-spacing:2.5px; background:transparent;</string>
+          </property>
+          <property name="text">
+           <string>PSP 3</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelPSP3">
+          <property name="styleSheet">
+           <string notr="true">color:#2E2820; font-family:&quot;Segoe UI&quot;; font-size:14px; font-weight:600; background:transparent;</string>
+          </property>
+          <property name="text">
+           <string>Búsqueda Inversa de x</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="vC4">
+        <property name="spacing">
+         <number>5</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="c4tag">
+          <property name="styleSheet">
+           <string notr="true">color:#7A6EA0; font-family:&quot;Segoe UI&quot;; font-size:9px; font-weight:700; letter-spacing:2.5px; background:transparent;</string>
+          </property>
+          <property name="text">
+           <string>PSP 4</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelPSP4card">
+          <property name="styleSheet">
+           <string notr="true">color:#2E2820; font-family:&quot;Segoe UI&quot;; font-size:14px; font-weight:600; background:transparent;</string>
+          </property>
+          <property name="text">
+           <string>Regresión + Predicción</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <spacer>
+      <property name="orientation">
+       <enum>Qt::Vertical</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>0</width>
+        <height>0</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="hFooter">
+      <property name="leftMargin">
+       <number>64</number>
+      </property>
+      <property name="topMargin">
+       <number>0</number>
+      </property>
+      <property name="rightMargin">
+       <number>64</number>
+      </property>
+      <property name="bottomMargin">
+       <number>0</number>
+      </property>
+      <item>
+       <spacer>
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>0</width>
+          <height>0</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1004</width>
+     <height>34</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuEjercicio_1">
+    <property name="title">
+     <string>Ejercicio 1</string>
+    </property>
+    <addaction name="ActionPSP1"/>
+    <addaction name="separator"/>
+    <addaction name="ActionPSP2"/>
+    <addaction name="separator"/>
+    <addaction name="ActionPSP3"/>
+    <addaction name="separator"/>
+    <addaction name="ActionPSP4"/>
+   </widget>
+   <addaction name="menuEjercicio_1"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="ActionPSP1">
+   <property name="text">
+    <string>PSP 1 — Regresión Lineal</string>
+   </property>
+  </action>
+  <action name="ActionPSP2">
+   <property name="text">
+    <string>PSP 2 — Integración Simpson</string>
+   </property>
+  </action>
+  <action name="ActionPSP3">
+   <property name="text">
+    <string>PSP 3 — Búsqueda Inversa de x</string>
+   </property>
+  </action>
+  <action name="ActionPSP4">
+   <property name="text">
+    <string>PSP 4 — Regresión + Predicción 70%</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
